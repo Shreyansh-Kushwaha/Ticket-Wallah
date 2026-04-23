@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#0a0800"/>
+  <path d="M6 18 H58 V28 A4 4 0 0 0 58 36 V46 H6 V36 A4 4 0 0 0 6 28 Z"
+        fill="#f59e0b" stroke="#0a0800" stroke-width="2"/>
+  <line x1="32" y1="20" x2="32" y2="44" stroke="#0a0800" stroke-width="1.4" stroke-dasharray="2.5 2"/>
+  <text x="19" y="38" font-family="'Arial Black', 'Helvetica Neue', sans-serif" font-weight="900" font-size="15" fill="#0a0800" text-anchor="middle">T</text>
+  <text x="45" y="38" font-family="'Arial Black', 'Helvetica Neue', sans-serif" font-weight="900" font-size="15" fill="#0a0800" text-anchor="middle">W</text>
+</svg>
